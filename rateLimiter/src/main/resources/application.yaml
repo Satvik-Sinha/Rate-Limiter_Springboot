@@ -1,3 +1,21 @@
 spring:
   application:
     name: rateLimiter
+
+server:
+  port: 8080
+
+rate-limiter:
+  tiers:
+    normal:
+      capacity: 3
+      refill-tokens: 2
+      refill-duration-seconds: 10
+    plus:
+      capacity: 5
+      refill-tokens: 3
+      refill-duration-seconds: 10
+    prime:
+      capacity: 7
+      refill-tokens: 5
+      refill-duration-seconds: 10
