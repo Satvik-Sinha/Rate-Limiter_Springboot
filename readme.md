@@ -1,4 +1,4 @@
-*** Try these postman curls to test v1 of rate-limiter ***
+** Try these postman curls to test v1 of rate-limiter **
 
 1- With API Key : 
 
